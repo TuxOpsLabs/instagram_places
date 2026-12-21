@@ -64,15 +64,15 @@
     "lang": "es",
     "source": "dict"
   },
-  "283096033": {
-    "name": "Palma De Mallorca Illes Baleares.",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "1774193396191679": {
     "name": "Paseo del Borne (Palma de Mallorca)",
     "lang": "es",
     "source": "dict"
+  },
+  "283096033": {
+    "name": "Palma De Mallorca Illes Baleares.",
+    "lang": "neutral",
+    "source": "ai"
   },
   "446568390": {
     "name": "Social Club Mallorca",
@@ -424,30 +424,30 @@
     "lang": "ca",
     "source": "dict"
   },
-  "1839813942934953": {
-    "name": "Mama Carmen's",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "2008353796063903": {
     "name": "La Llotja",
     "lang": "ca",
     "source": "dict"
+  },
+  "1839813942934953": {
+    "name": "Mama Carmen's",
+    "lang": "neutral",
+    "source": "ai"
   },
   "340162033": {
     "name": "La Seu - Palma De Mallorca",
     "lang": "es",
     "source": "ai"
   },
-  "1787853678172068": {
-    "name": "The Cathedral of Santa Maria of Palma",
-    "lang": "en",
-    "source": "dict"
-  },
   "102580625935749": {
     "name": "Nobis Hotel Palma",
     "lang": "neutral",
     "source": "ai"
+  },
+  "1787853678172068": {
+    "name": "The Cathedral of Santa Maria of Palma",
+    "lang": "en",
+    "source": "dict"
   },
   "943447687": {
     "name": "Luna Palma",
@@ -709,14 +709,14 @@
     "lang": "en",
     "source": "dict"
   },
-  "1027891508": {
-    "name": "Ciutat de Mallorca Palma de Mallorca",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "116515155428214": {
     "name": "Fornet de La Soca",
     "lang": "ca",
+    "source": "ai"
+  },
+  "1027891508": {
+    "name": "Ciutat de Mallorca Palma de Mallorca",
+    "lang": "neutral",
     "source": "ai"
   },
   "239530249": {
@@ -839,14 +839,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "240690057": {
-    "name": "Les Baléares, Palma de Majorque",
-    "lang": "other",
-    "source": "ai"
-  },
   "1504110936482749": {
     "name": "Kaelum Club",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "240690057": {
+    "name": "Les Baléares, Palma de Majorque",
+    "lang": "other",
     "source": "ai"
   },
   "333941740": {
@@ -929,14 +929,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "556782128": {
-    "name": "Ginbo",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "101754538859315": {
     "name": "La Caña Palma",
     "lang": "es",
+    "source": "ai"
+  },
+  "556782128": {
+    "name": "Ginbo",
+    "lang": "neutral",
     "source": "ai"
   },
   "248513790": {
@@ -954,30 +954,30 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "274078766803767": {
-    "name": "El Llorenc Parc de la Mar",
-    "lang": "ca",
-    "source": "dict"
-  },
   "371476548": {
     "name": "Real Club Nautico Palma",
     "lang": "neutral",
     "source": "ai"
+  },
+  "274078766803767": {
+    "name": "El Llorenc Parc de la Mar",
+    "lang": "ca",
+    "source": "dict"
   },
   "102697601717506": {
     "name": "Can Pastilla, Mallorca, Spain",
     "lang": "en",
     "source": "dict"
   },
-  "242435222983030": {
-    "name": "Anita Cakes",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "538835673169405": {
     "name": "Plaza De La Reina, Palma De Mallorca",
     "lang": "es",
     "source": "dict"
+  },
+  "242435222983030": {
+    "name": "Anita Cakes",
+    "lang": "neutral",
+    "source": "ai"
   },
   "414922598": {
     "name": "Rosevelvet Eatery",
@@ -989,15 +989,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "687016254794467": {
-    "name": "Camp de Mar Andrax",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "469244416": {
     "name": "Restaurante Nola",
     "lang": "es",
     "source": "dict"
+  },
+  "687016254794467": {
+    "name": "Camp de Mar Andrax",
+    "lang": "neutral",
+    "source": "ai"
   },
   "954004531477011": {
     "name": "Cappuccino Grand Cafe",
@@ -1049,13 +1049,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "238337247": {
-    "name": "Havanna Bar",
+  "575537746": {
+    "name": "MISE EN PLACE",
     "lang": "neutral",
     "source": "ai"
   },
-  "575537746": {
-    "name": "MISE EN PLACE",
+  "238337247": {
+    "name": "Havanna Bar",
     "lang": "neutral",
     "source": "ai"
   },
@@ -1179,6 +1179,11 @@
     "lang": "en",
     "source": "dict"
   },
+  "487951082": {
+    "name": "Boulevard Maritimo Club",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "311980472691833": {
     "name": "Cala Del Mago Mallorca",
     "lang": "neutral",
@@ -1188,11 +1193,6 @@
     "name": "Avenida Jaime III",
     "lang": "es",
     "source": "dict"
-  },
-  "487951082": {
-    "name": "Boulevard Maritimo Club",
-    "lang": "neutral",
-    "source": "ai"
   },
   "455155904598144": {
     "name": "Ayna",
@@ -1279,15 +1279,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "756479684": {
-    "name": "Santa Eulalia",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "345380235": {
     "name": "Llotja de Palma",
     "lang": "ca",
     "source": "dict"
+  },
+  "756479684": {
+    "name": "Santa Eulalia",
+    "lang": "neutral",
+    "source": "ai"
   },
   "551499138531055": {
     "name": "Bazaar Tapas Bar & Restaurante",
@@ -1794,13 +1794,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "879589818830412": {
-    "name": "Illetas",
+  "747161095468006": {
+    "name": "Gallery Red",
     "lang": "neutral",
     "source": "ai"
   },
-  "747161095468006": {
-    "name": "Gallery Red",
+  "879589818830412": {
+    "name": "Illetas",
     "lang": "neutral",
     "source": "ai"
   },
@@ -1844,14 +1844,14 @@
     "lang": "es",
     "source": "dict"
   },
-  "238308266": {
-    "name": "Playa Es Trenc",
-    "lang": "es",
-    "source": "dict"
-  },
   "386927715": {
     "name": "Cathedral De Palma",
     "lang": "en",
+    "source": "dict"
+  },
+  "238308266": {
+    "name": "Playa Es Trenc",
+    "lang": "es",
     "source": "dict"
   },
   "589750431083061": {
@@ -2109,14 +2109,19 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "210889502845116": {
+    "name": "Banys Arabs (Arab Baths)",
+    "lang": "ca",
+    "source": "dict"
+  },
   "242286187": {
     "name": "Plaza De La Reina",
     "lang": "es",
     "source": "dict"
   },
-  "210889502845116": {
-    "name": "Banys Arabs (Arab Baths)",
-    "lang": "ca",
+  "238796343": {
+    "name": "Plaza Santa Eulalia",
+    "lang": "es",
     "source": "dict"
   },
   "235602250": {
@@ -2124,24 +2129,19 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "238796343": {
-    "name": "Plaza Santa Eulalia",
-    "lang": "es",
-    "source": "dict"
-  },
   "101852661679025": {
     "name": "La Molienda Arxiduc",
-    "lang": "neutral",
-    "source": "ai"
-  },
-  "801693264": {
-    "name": "El Neo Restaurant",
     "lang": "neutral",
     "source": "ai"
   },
   "723405674679419": {
     "name": "Basilica De Sant Miquel",
     "lang": "es",
+    "source": "ai"
+  },
+  "801693264": {
+    "name": "El Neo Restaurant",
+    "lang": "neutral",
     "source": "ai"
   },
   "240620758": {
@@ -2194,23 +2194,23 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "109155248117879": {
-    "name": "Basilica de San Miguel Palma de Mallorca",
-    "lang": "es",
-    "source": "ai"
-  },
   "872138276451797": {
     "name": "Palacio Can Marques",
     "lang": "es",
     "source": "dict"
   },
-  "316062999": {
-    "name": "Casal Balaguer",
-    "lang": "neutral",
+  "109155248117879": {
+    "name": "Basilica de San Miguel Palma de Mallorca",
+    "lang": "es",
     "source": "ai"
   },
   "1031945993": {
     "name": "Casa Maruka",
+    "lang": "neutral",
+    "source": "ai"
+  },
+  "316062999": {
+    "name": "Casal Balaguer",
     "lang": "neutral",
     "source": "ai"
   },
@@ -2239,15 +2239,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "130209997515893": {
-    "name": "Plaça d'Espanya",
-    "lang": "ca",
-    "source": "dict"
-  },
   "436672133381385": {
     "name": "Tast Culinary Projects",
     "lang": "neutral",
     "source": "ai"
+  },
+  "130209997515893": {
+    "name": "Plaça d'Espanya",
+    "lang": "ca",
+    "source": "dict"
   },
   "864293345": {
     "name": "Hotel Innside Palma Center",
@@ -2284,13 +2284,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "103444418541262": {
-    "name": "Mr Xiao",
+  "345999719289696": {
+    "name": "Ola Poke",
     "lang": "neutral",
     "source": "ai"
   },
-  "345999719289696": {
-    "name": "Ola Poke",
+  "103444418541262": {
+    "name": "Mr Xiao",
     "lang": "neutral",
     "source": "ai"
   },
@@ -2334,13 +2334,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "991634460885032": {
-    "name": "Palma Casco Antiguo",
+  "1733082723611756": {
+    "name": "Calixto Restaurante",
     "lang": "es",
     "source": "dict"
   },
-  "1733082723611756": {
-    "name": "Calixto Restaurante",
+  "991634460885032": {
+    "name": "Palma Casco Antiguo",
     "lang": "es",
     "source": "dict"
   },
@@ -2354,6 +2354,11 @@
     "lang": "es",
     "source": "dict"
   },
+  "108297331720639": {
+    "name": "Giromatto",
+    "lang": "other",
+    "source": "ai"
+  },
   "277912392": {
     "name": "Bianco e Rosso",
     "lang": "other",
@@ -2363,11 +2368,6 @@
     "name": "Plaza de toros de Palma Coliseo Balear",
     "lang": "es",
     "source": "dict"
-  },
-  "108297331720639": {
-    "name": "Giromatto",
-    "lang": "other",
-    "source": "ai"
   },
   "802756195": {
     "name": "Restaurante el Pilon",
@@ -2439,11 +2439,6 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "2195148890511259": {
-    "name": "Paseo Maritimo, Mallorca",
-    "lang": "es",
-    "source": "dict"
-  },
   "1019780672": {
     "name": "Kingdom Skateboard Shop",
     "lang": "en",
@@ -2454,20 +2449,25 @@
     "lang": "es",
     "source": "dict"
   },
-  "475363887": {
-    "name": "Festival Park Centro Ocio Festival Park, Autopista Palma-Inca, Mallorca,",
+  "2195148890511259": {
+    "name": "Paseo Maritimo, Mallorca",
     "lang": "es",
     "source": "dict"
   },
-  "346144074": {
-    "name": "Anima Beach Club",
-    "lang": "en",
+  "475363887": {
+    "name": "Festival Park Centro Ocio Festival Park, Autopista Palma-Inca, Mallorca,",
+    "lang": "es",
     "source": "dict"
   },
   "467805184046872": {
     "name": "Pere Garau",
     "lang": "neutral",
     "source": "ai"
+  },
+  "346144074": {
+    "name": "Anima Beach Club",
+    "lang": "en",
+    "source": "dict"
   },
   "944069107": {
     "name": "Sadrassana",
@@ -2489,15 +2489,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1019416774": {
-    "name": "PRO Bodybuilding Center",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "237987024": {
     "name": "Passeig Marítim (Palma De Mallorca)",
     "lang": "ca",
     "source": "dict"
+  },
+  "1019416774": {
+    "name": "PRO Bodybuilding Center",
+    "lang": "neutral",
+    "source": "ai"
   },
   "262189451": {
     "name": "Calle Blanquerna, Palma",
@@ -2519,13 +2519,13 @@
     "lang": "en",
     "source": "dict"
   },
-  "1004823120": {
-    "name": "Hotel Mirador",
+  "113902503817179": {
+    "name": "BACAN",
     "lang": "neutral",
     "source": "ai"
   },
-  "113902503817179": {
-    "name": "BACAN",
+  "1004823120": {
+    "name": "Hotel Mirador",
     "lang": "neutral",
     "source": "ai"
   },
@@ -2564,14 +2564,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "727338717422001": {
-    "name": "Catedral de Santa María de Palma de Mallorca",
-    "lang": "es",
-    "source": "ai"
-  },
   "290207": {
     "name": "Caixa forum",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "727338717422001": {
+    "name": "Catedral de Santa María de Palma de Mallorca",
+    "lang": "es",
     "source": "ai"
   },
   "323997031284062": {
@@ -2699,13 +2699,13 @@
     "lang": "es",
     "source": "ai"
   },
-  "266078946": {
-    "name": "LENNOX - The Pub",
+  "393643403": {
+    "name": "Royal Palace Of The Almudaina, Palma De Mallorca",
     "lang": "en",
     "source": "dict"
   },
-  "393643403": {
-    "name": "Royal Palace Of The Almudaina, Palma De Mallorca",
+  "266078946": {
+    "name": "LENNOX - The Pub",
     "lang": "en",
     "source": "dict"
   },
@@ -2834,28 +2834,28 @@
     "lang": "ca",
     "source": "dict"
   },
-  "1376979632557355": {
-    "name": "Ayuntamiento de Palma de Mallorca",
-    "lang": "es",
-    "source": "dict"
-  },
   "931437503": {
     "name": "La Dragonera Mallorca",
     "lang": "neutral",
     "source": "ai"
+  },
+  "1376979632557355": {
+    "name": "Ayuntamiento de Palma de Mallorca",
+    "lang": "es",
+    "source": "dict"
   },
   "716551164": {
     "name": "The Wine Side",
     "lang": "en",
     "source": "dict"
   },
-  "124580552566603": {
-    "name": "GOFitter",
+  "2324118067866201": {
+    "name": "Hotel Basilica",
     "lang": "neutral",
     "source": "ai"
   },
-  "2324118067866201": {
-    "name": "Hotel Basilica",
+  "124580552566603": {
+    "name": "GOFitter",
     "lang": "neutral",
     "source": "ai"
   },
@@ -2929,15 +2929,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "255317722": {
-    "name": "Centro Ciudad Palma Mallorca",
-    "lang": "es",
-    "source": "dict"
-  },
   "652441385230904": {
     "name": "A GoGò Pizzabar",
     "lang": "neutral",
     "source": "ai"
+  },
+  "255317722": {
+    "name": "Centro Ciudad Palma Mallorca",
+    "lang": "es",
+    "source": "dict"
   },
   "2106925739544068": {
     "name": "Catedrale di Palme de Mallorca",
@@ -3099,25 +3099,25 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "6181681": {
-    "name": "ESERP Digital Business & Law School",
-    "lang": "en",
-    "source": "dict"
-  },
   "571749216332047": {
     "name": "El Yucateco Pelanà, Repúblicade Yucatánen palma.",
     "lang": "neutral",
     "source": "ai"
   },
-  "107678874160599": {
-    "name": "Colmado Hispania",
-    "lang": "neutral",
-    "source": "ai"
+  "6181681": {
+    "name": "ESERP Digital Business & Law School",
+    "lang": "en",
+    "source": "dict"
   },
   "300052641": {
     "name": "Palma De Majorca",
     "lang": "en",
     "source": "dict"
+  },
+  "107678874160599": {
+    "name": "Colmado Hispania",
+    "lang": "neutral",
+    "source": "ai"
   },
   "101893971801923": {
     "name": "Nivia Hotel Collection",
@@ -3134,28 +3134,28 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "948259708649974": {
-    "name": "Simple Smart Food Bar",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "112613704212184": {
     "name": "Plaça De La Reina",
     "lang": "ca",
     "source": "dict"
+  },
+  "948259708649974": {
+    "name": "Simple Smart Food Bar",
+    "lang": "neutral",
+    "source": "ai"
   },
   "251118970": {
     "name": "Restaurante Koh",
     "lang": "es",
     "source": "dict"
   },
-  "331573373916120": {
-    "name": "Plaça del Rei Joan Carles I",
+  "15845147": {
+    "name": "Jardins de la Misericòrdia.",
     "lang": "ca",
     "source": "dict"
   },
-  "15845147": {
-    "name": "Jardins de la Misericòrdia.",
+  "331573373916120": {
+    "name": "Plaça del Rei Joan Carles I",
     "lang": "ca",
     "source": "dict"
   },
@@ -3219,13 +3219,13 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "1943719455923050": {
+    "name": "Palau Municipal D‘sports Son Moix",
+    "lang": "ca",
+    "source": "dict"
+  },
   "331335087": {
     "name": "Andrax",
-    "lang": "neutral",
-    "source": "ai"
-  },
-  "107242774967699": {
-    "name": "La Malvasia Mallorca",
     "lang": "neutral",
     "source": "ai"
   },
@@ -3234,15 +3234,15 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "107242774967699": {
+    "name": "La Malvasia Mallorca",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "962162743": {
     "name": "St. Ambros Ristorante Pizzeria",
     "lang": "other",
     "source": "ai"
-  },
-  "1943719455923050": {
-    "name": "Palau Municipal D‘sports Son Moix",
-    "lang": "ca",
-    "source": "dict"
   },
   "100244558401075": {
     "name": "Jazminthing",
@@ -3254,15 +3254,15 @@
     "lang": "en",
     "source": "dict"
   },
-  "336316956": {
-    "name": "El Jardín de las Delicias",
-    "lang": "es",
-    "source": "dict"
-  },
   "1016271790": {
     "name": "El SALÓN",
     "lang": "es",
     "source": "ai"
+  },
+  "336316956": {
+    "name": "El Jardín de las Delicias",
+    "lang": "es",
+    "source": "dict"
   },
   "645416242": {
     "name": "PalmaDog",
@@ -3274,15 +3274,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1552832091690317": {
-    "name": "Cala Blava, Mallorca",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "1025075078": {
     "name": "Restaurante Quadrat",
     "lang": "es",
     "source": "dict"
+  },
+  "1552832091690317": {
+    "name": "Cala Blava, Mallorca",
+    "lang": "neutral",
+    "source": "ai"
   },
   "1034952347": {
     "name": "RA MA Institute Mallorca",
@@ -3329,15 +3329,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "9595820": {
-    "name": "Banc de Sang i Teixits de les Illes Balears",
-    "lang": "ca",
-    "source": "dict"
-  },
   "103795694484321": {
     "name": "Can Frasquet Tapas Bar",
     "lang": "neutral",
     "source": "ai"
+  },
+  "9595820": {
+    "name": "Banc de Sang i Teixits de les Illes Balears",
+    "lang": "ca",
+    "source": "dict"
   },
   "371075876": {
     "name": "Nuevo Victoria Club",
@@ -3354,20 +3354,20 @@
     "lang": "en",
     "source": "dict"
   },
-  "731549393": {
-    "name": "Chez Camille",
-    "lang": "other",
-    "source": "ai"
+  "955991262": {
+    "name": "Sala Augusta Plaza España",
+    "lang": "es",
+    "source": "dict"
   },
   "898569080": {
     "name": "Cattedrale Di Maiorca",
     "lang": "other",
     "source": "ai"
   },
-  "955991262": {
-    "name": "Sala Augusta Plaza España",
-    "lang": "es",
-    "source": "dict"
+  "731549393": {
+    "name": "Chez Camille",
+    "lang": "other",
+    "source": "ai"
   },
   "1028308618": {
     "name": "ThomasBakeshop",
@@ -3399,13 +3399,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "1021062417": {
-    "name": "Canela",
+  "335064980605320": {
+    "name": "Costa De Sa Pols",
     "lang": "neutral",
     "source": "ai"
   },
-  "335064980605320": {
-    "name": "Costa De Sa Pols",
+  "1021062417": {
+    "name": "Canela",
     "lang": "neutral",
     "source": "ai"
   },
@@ -3454,15 +3454,15 @@
     "lang": "es",
     "source": "dict"
   },
-  "273344140": {
-    "name": "Faro De Formentor",
-    "lang": "es",
-    "source": "dict"
-  },
   "229168991": {
     "name": "La Bóveda",
     "lang": "es",
     "source": "ai"
+  },
+  "273344140": {
+    "name": "Faro De Formentor",
+    "lang": "es",
+    "source": "dict"
   },
   "270562708": {
     "name": "HM Balanguera Hotel Palma Mallorca",
@@ -3504,15 +3504,15 @@
     "lang": "es",
     "source": "dict"
   },
-  "1634820850167997": {
-    "name": "Varadero PALMA",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "108624954009265": {
     "name": "Museu d'Art Sacre de Mallorca",
     "lang": "ca",
     "source": "dict"
+  },
+  "1634820850167997": {
+    "name": "Varadero PALMA",
+    "lang": "neutral",
+    "source": "ai"
   },
   "270211441": {
     "name": "Puerto Soller",
@@ -3529,13 +3529,18 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "925645988": {
+    "name": "Hotel Saragota En Palma De Mallorca",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "1025530050": {
     "name": "HERA ZEUS",
     "lang": "other",
     "source": "ai"
   },
-  "925645988": {
-    "name": "Hotel Saragota En Palma De Mallorca",
+  "153675715038171": {
+    "name": "Green Mermaid Tattoo",
     "lang": "neutral",
     "source": "ai"
   },
@@ -3546,11 +3551,6 @@
   },
   "810071972": {
     "name": "Palma Marina",
-    "lang": "neutral",
-    "source": "ai"
-  },
-  "153675715038171": {
-    "name": "Green Mermaid Tattoo",
     "lang": "neutral",
     "source": "ai"
   },
@@ -3599,24 +3599,24 @@
     "lang": "en",
     "source": "dict"
   },
-  "660495198": {
-    "name": "Global Tattoo The Factory",
-    "lang": "en",
-    "source": "dict"
-  },
-  "1379528569004124": {
-    "name": "Toutatis",
-    "lang": "other",
-    "source": "ai"
-  },
   "435496516838156": {
     "name": "La Parada",
     "lang": "neutral",
     "source": "ai"
   },
+  "660495198": {
+    "name": "Global Tattoo The Factory",
+    "lang": "en",
+    "source": "dict"
+  },
   "1019198612": {
     "name": "Colchones Lowcost Mallorca",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "1379528569004124": {
+    "name": "Toutatis",
+    "lang": "other",
     "source": "ai"
   },
   "174058522945537": {
@@ -3629,13 +3629,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "756990001313315": {
-    "name": "Vinostrum La Fábrica 45",
+  "114724223781015": {
+    "name": "We Lovers Store",
     "lang": "neutral",
     "source": "ai"
   },
-  "114724223781015": {
-    "name": "We Lovers Store",
+  "756990001313315": {
+    "name": "Vinostrum La Fábrica 45",
     "lang": "neutral",
     "source": "ai"
   },
@@ -3659,15 +3659,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1457164144399814": {
-    "name": "Nativo coffee & cocktails",
-    "lang": "en",
-    "source": "dict"
-  },
   "27565932": {
     "name": "Univers del Còmic",
     "lang": "ca",
     "source": "ai"
+  },
+  "1457164144399814": {
+    "name": "Nativo coffee & cocktails",
+    "lang": "en",
+    "source": "dict"
   },
   "240032925850727": {
     "name": "Tablao Flamenco Alma",
@@ -3684,16 +3684,6 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1014325947": {
-    "name": "GTS Mallorca",
-    "lang": "neutral",
-    "source": "ai"
-  },
-  "510433326": {
-    "name": "Ies Josep Maria Llompart",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "347258748": {
     "name": "Café Sa Ronda",
     "lang": "neutral",
@@ -3704,13 +3694,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "1133538013379805": {
-    "name": "Calad'or Palma De Mallorca",
+  "510433326": {
+    "name": "Ies Josep Maria Llompart",
     "lang": "neutral",
     "source": "ai"
   },
-  "244656799": {
-    "name": "Abaco, Palma",
+  "1014325947": {
+    "name": "GTS Mallorca",
     "lang": "neutral",
     "source": "ai"
   },
@@ -3718,6 +3708,16 @@
     "name": "Nala Brunch & Coffee",
     "lang": "en",
     "source": "dict"
+  },
+  "244656799": {
+    "name": "Abaco, Palma",
+    "lang": "neutral",
+    "source": "ai"
+  },
+  "1133538013379805": {
+    "name": "Calad'or Palma De Mallorca",
+    "lang": "neutral",
+    "source": "ai"
   },
   "1030831410": {
     "name": "Auditorium de Palma de Mallorca",
@@ -3859,6 +3859,11 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "1254187644737161": {
+    "name": "Passeig Des Born",
+    "lang": "ca",
+    "source": "dict"
+  },
   "1015707127": {
     "name": "La Tortilleria de Palma",
     "lang": "es",
@@ -3868,11 +3873,6 @@
     "name": "Palma Intermodal Station",
     "lang": "neutral",
     "source": "ai"
-  },
-  "1254187644737161": {
-    "name": "Passeig Des Born",
-    "lang": "ca",
-    "source": "dict"
   },
   "1218782888139833": {
     "name": "Puig de massanella",
@@ -3924,15 +3924,15 @@
     "lang": "other",
     "source": "ai"
   },
-  "1625475341013588": {
-    "name": "Belartico",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "356655881743608": {
     "name": "Osteria de Plaça Sant Francesc",
     "lang": "ca",
     "source": "dict"
+  },
+  "1625475341013588": {
+    "name": "Belartico",
+    "lang": "neutral",
+    "source": "ai"
   },
   "1767074293537719": {
     "name": "Cala D'es Trenc. Islas Baleares",
@@ -3984,13 +3984,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "2423624317850181": {
-    "name": "Vagabundos Palma",
+  "861464390": {
+    "name": "Juzgados-Sa Gerreria",
     "lang": "neutral",
     "source": "ai"
   },
-  "861464390": {
-    "name": "Juzgados-Sa Gerreria",
+  "2423624317850181": {
+    "name": "Vagabundos Palma",
     "lang": "neutral",
     "source": "ai"
   },
@@ -4034,14 +4034,14 @@
     "lang": "es",
     "source": "dict"
   },
-  "2082026115445355": {
-    "name": "Playa Cueva De Portals Vells",
-    "lang": "es",
-    "source": "dict"
-  },
   "322355891739556": {
     "name": "Alcudia Old town",
     "lang": "en",
+    "source": "dict"
+  },
+  "2082026115445355": {
+    "name": "Playa Cueva De Portals Vells",
+    "lang": "es",
     "source": "dict"
   },
   "393603805": {
@@ -4079,6 +4079,11 @@
     "lang": "en",
     "source": "dict"
   },
+  "1014142812": {
+    "name": "Plaza Cort",
+    "lang": "es",
+    "source": "dict"
+  },
   "6886630": {
     "name": "Hotel Gran Melia Victoria",
     "lang": "neutral",
@@ -4109,6 +4114,11 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "179237142670421": {
+    "name": "DiamondNails",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "230136969": {
     "name": "Puerto Marítimo de Palma de Mallorca",
     "lang": "es",
@@ -4129,19 +4139,9 @@
     "lang": "es",
     "source": "ai"
   },
-  "1014142812": {
-    "name": "Plaza Cort",
-    "lang": "es",
-    "source": "dict"
-  },
   "106372821172457": {
     "name": "Ninola Taberna Mediterránea",
     "lang": "es",
-    "source": "ai"
-  },
-  "179237142670421": {
-    "name": "DiamondNails",
-    "lang": "neutral",
     "source": "ai"
   },
   "110066094959902": {
@@ -4219,29 +4219,34 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "241421565": {
-    "name": "Plaza del Tubo",
-    "lang": "es",
-    "source": "dict"
-  },
   "13251448": {
     "name": "Hospital General De Mallorca",
     "lang": "es",
     "source": "ai"
   },
-  "141058516701482": {
-    "name": "MOLA",
-    "lang": "neutral",
-    "source": "ai"
+  "241421565": {
+    "name": "Plaza del Tubo",
+    "lang": "es",
+    "source": "dict"
   },
   "100610812665648": {
     "name": "Restaurante Brutal",
     "lang": "es",
     "source": "dict"
   },
+  "141058516701482": {
+    "name": "MOLA",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "106221932749607": {
     "name": "Ies Ramon Llull",
     "lang": "ca",
+    "source": "ai"
+  },
+  "101186188352811": {
+    "name": "Wine Spot",
+    "lang": "neutral",
     "source": "ai"
   },
   "102927124531333": {
@@ -4252,11 +4257,6 @@
   "911975698915316": {
     "name": "Montmatre",
     "lang": "other",
-    "source": "ai"
-  },
-  "101186188352811": {
-    "name": "Wine Spot",
-    "lang": "neutral",
     "source": "ai"
   },
   "127406384553262": {
@@ -4274,15 +4274,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "114709211875584": {
-    "name": "Colegio de Nuestra Señora de Montesión",
-    "lang": "es",
-    "source": "dict"
-  },
   "184173558292224": {
     "name": "Sa Bodegueta",
     "lang": "neutral",
     "source": "ai"
+  },
+  "114709211875584": {
+    "name": "Colegio de Nuestra Señora de Montesión",
+    "lang": "es",
+    "source": "dict"
   },
   "897091434": {
     "name": "SanaGym Mallorca",
@@ -4314,14 +4314,19 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "242376797": {
+    "name": "L'Osteria di Giovanni",
+    "lang": "other",
+    "source": "ai"
+  },
   "948176998622724": {
     "name": "EAT Vacuum Cooking",
     "lang": "neutral",
     "source": "ai"
   },
-  "242376797": {
-    "name": "L'Osteria di Giovanni",
-    "lang": "other",
+  "920187784514666": {
+    "name": "Toki Sushi",
+    "lang": "neutral",
     "source": "ai"
   },
   "190139015256064": {
@@ -4338,11 +4343,6 @@
     "name": "Restaurante Ca'n manolo Palma",
     "lang": "es",
     "source": "dict"
-  },
-  "920187784514666": {
-    "name": "Toki Sushi",
-    "lang": "neutral",
-    "source": "ai"
   },
   "223125464711846": {
     "name": "Palacio Real de la Almudaina",
@@ -4369,13 +4369,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "820059043": {
-    "name": "En la Gloria",
+  "310270966": {
+    "name": "Port des Canonge",
     "lang": "neutral",
     "source": "ai"
   },
-  "310270966": {
-    "name": "Port des Canonge",
+  "820059043": {
+    "name": "En la Gloria",
     "lang": "neutral",
     "source": "ai"
   },
@@ -4394,30 +4394,30 @@
     "lang": "es",
     "source": "dict"
   },
+  "228580783679333": {
+    "name": "El Caminito Palma",
+    "lang": "es",
+    "source": "ai"
+  },
   "1864854173590832": {
     "name": "La Tremenda",
     "lang": "neutral",
     "source": "ai"
-  },
-  "478404699004279": {
-    "name": "Playa De Sa Calobra",
-    "lang": "es",
-    "source": "dict"
   },
   "2092646160798603": {
     "name": "Rooftop pool @ es princep",
     "lang": "en",
     "source": "dict"
   },
+  "478404699004279": {
+    "name": "Playa De Sa Calobra",
+    "lang": "es",
+    "source": "dict"
+  },
   "451515647": {
     "name": "WhyNot Cocktail Bar",
     "lang": "en",
     "source": "dict"
-  },
-  "228580783679333": {
-    "name": "El Caminito Palma",
-    "lang": "es",
-    "source": "ai"
   },
   "1954575118181495": {
     "name": "SOM CrossFit",
@@ -4479,23 +4479,23 @@
     "lang": "other",
     "source": "ai"
   },
-  "254187816": {
-    "name": "Carlos Martin Peluqueros",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "229110080": {
     "name": "Paseo De Portixol - Marítimo",
     "lang": "es",
     "source": "dict"
   },
-  "114397324893812": {
-    "name": "JS Palma Plaza",
-    "lang": "es",
-    "source": "dict"
+  "254187816": {
+    "name": "Carlos Martin Peluqueros",
+    "lang": "neutral",
+    "source": "ai"
   },
   "105137858421360": {
     "name": "Fundación Juan March - Palma",
+    "lang": "es",
+    "source": "dict"
+  },
+  "114397324893812": {
+    "name": "JS Palma Plaza",
     "lang": "es",
     "source": "dict"
   },
@@ -4784,14 +4784,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "238879616787539": {
-    "name": "Destino Pacha Ibiza",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "557836934": {
     "name": "Mercadillo De Sant Jordi",
     "lang": "es",
+    "source": "ai"
+  },
+  "238879616787539": {
+    "name": "Destino Pacha Ibiza",
+    "lang": "neutral",
     "source": "ai"
   },
   "4592536": {
@@ -5434,15 +5434,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "132368416808384": {
-    "name": "Restaurante \"Bella Napoli\"-Ibiza",
-    "lang": "es",
-    "source": "dict"
-  },
   "337835496659603": {
     "name": "Nobu Restaurant Ibiza",
     "lang": "neutral",
     "source": "ai"
+  },
+  "132368416808384": {
+    "name": "Restaurante \"Bella Napoli\"-Ibiza",
+    "lang": "es",
+    "source": "dict"
   },
   "295864129": {
     "name": "Cap Martinet",
@@ -5594,14 +5594,14 @@
     "lang": "en",
     "source": "dict"
   },
-  "415203569073566": {
-    "name": "Ushuaïa",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "356195641": {
     "name": "Aigües Blanques",
     "lang": "ca",
+    "source": "ai"
+  },
+  "415203569073566": {
+    "name": "Ushuaïa",
+    "lang": "neutral",
     "source": "ai"
   },
   "1767538563273331": {
@@ -5814,15 +5814,15 @@
     "lang": "en",
     "source": "dict"
   },
-  "538181616555094": {
-    "name": "Café Mar y Sol",
-    "lang": "es",
-    "source": "dict"
-  },
   "264079770816849": {
     "name": "El Cicheto Ibiza",
     "lang": "neutral",
     "source": "ai"
+  },
+  "538181616555094": {
+    "name": "Café Mar y Sol",
+    "lang": "es",
+    "source": "dict"
   },
   "253944858": {
     "name": "Talamanca Ibiza",
@@ -5924,13 +5924,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "111809465506418": {
-    "name": "Hotel Pacha Ibiza",
+  "107563115018864": {
+    "name": "Montesol Experimental",
     "lang": "neutral",
     "source": "ai"
   },
-  "107563115018864": {
-    "name": "Montesol Experimental",
+  "111809465506418": {
+    "name": "Hotel Pacha Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -6079,14 +6079,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "262567375": {
-    "name": "Faro Pilar de la Mola, Formentera",
-    "lang": "es",
-    "source": "dict"
-  },
   "531579088": {
     "name": "Mercat Nou",
     "lang": "ca",
+    "source": "dict"
+  },
+  "262567375": {
+    "name": "Faro Pilar de la Mola, Formentera",
+    "lang": "es",
     "source": "dict"
   },
   "333539913901392": {
@@ -6344,13 +6344,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "322546638": {
-    "name": "Usuahia Ibiza",
+  "542490996243101": {
+    "name": "Avyca Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
-  "542490996243101": {
-    "name": "Avyca Ibiza",
+  "322546638": {
+    "name": "Usuahia Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -6359,15 +6359,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "4588156": {
-    "name": "Hotel Ibiza Playa",
-    "lang": "es",
-    "source": "dict"
-  },
   "272877518": {
     "name": "Port D'Eivissa Ibiza",
     "lang": "neutral",
     "source": "ai"
+  },
+  "4588156": {
+    "name": "Hotel Ibiza Playa",
+    "lang": "es",
+    "source": "dict"
   },
   "363759113490200": {
     "name": "Puerto Fino Ibiza",
@@ -6509,18 +6509,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "105969288592697": {
-    "name": "Pantastic Ibiza",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "255441039": {
     "name": "Nassau Beach Club, Ibiza",
     "lang": "en",
     "source": "dict"
   },
-  "666831623179891": {
-    "name": "Crazy Pizza Ibiza",
+  "105969288592697": {
+    "name": "Pantastic Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -6528,6 +6523,11 @@
     "name": "Ibiza Can Tixedo Sports Bar Restaurante",
     "lang": "es",
     "source": "dict"
+  },
+  "666831623179891": {
+    "name": "Crazy Pizza Ibiza",
+    "lang": "neutral",
+    "source": "ai"
   },
   "1369117746481602": {
     "name": "Mitch's Bar Ibiza",
@@ -6559,15 +6559,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "105619834843740": {
-    "name": "Pino ibiza",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "631036271": {
     "name": "Los Bodegueros Ibiza",
     "lang": "es",
     "source": "dict"
+  },
+  "105619834843740": {
+    "name": "Pino ibiza",
+    "lang": "neutral",
+    "source": "ai"
   },
   "839000274": {
     "name": "Dado Bar Ibiza",
@@ -6789,15 +6789,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "524062917795408": {
-    "name": "Plaza De La Paz Ibiza",
-    "lang": "es",
-    "source": "dict"
-  },
   "712381709107846": {
     "name": "Catedral de Santa Maria",
     "lang": "es",
     "source": "ai"
+  },
+  "524062917795408": {
+    "name": "Plaza De La Paz Ibiza",
+    "lang": "es",
+    "source": "dict"
   },
   "351039378": {
     "name": "Restaurante Can D'en Parra",
@@ -6819,14 +6819,14 @@
     "lang": "es",
     "source": "ai"
   },
-  "5761352": {
-    "name": "Comidas Bar San Juan",
-    "lang": "es",
-    "source": "ai"
-  },
   "1030666574": {
     "name": "OD Hotel Ocean Drive Ibiza",
     "lang": "en",
+    "source": "ai"
+  },
+  "5761352": {
+    "name": "Comidas Bar San Juan",
+    "lang": "es",
     "source": "ai"
   },
   "288494435383164": {
@@ -6894,14 +6894,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "495220864310598": {
-    "name": "Plaça des Parc",
-    "lang": "ca",
-    "source": "dict"
-  },
   "216212682202611": {
     "name": "Pago Pago by Ibiza Jet",
     "lang": "en",
+    "source": "dict"
+  },
+  "495220864310598": {
+    "name": "Plaça des Parc",
+    "lang": "ca",
     "source": "dict"
   },
   "272479456697245": {
@@ -6914,13 +6914,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "11813338": {
-    "name": "La Caracola",
+  "2126264127387052": {
+    "name": "Bistro del mar",
     "lang": "es",
     "source": "ai"
   },
-  "2126264127387052": {
-    "name": "Bistro del mar",
+  "11813338": {
+    "name": "La Caracola",
     "lang": "es",
     "source": "ai"
   },
@@ -6999,15 +6999,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "302857353": {
-    "name": "Divino Cafè, Ibiza",
-    "lang": "ca",
-    "source": "dict"
-  },
   "339344703128851": {
     "name": "BORN",
     "lang": "neutral",
     "source": "ai"
+  },
+  "302857353": {
+    "name": "Divino Cafè, Ibiza",
+    "lang": "ca",
+    "source": "dict"
   },
   "481115": {
     "name": "Parque de La Paz",
@@ -7169,13 +7169,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "852613168247716": {
-    "name": "Sa Pedrera - Atlantis",
+  "3815906": {
+    "name": "Jet Apartments - IBIZA",
     "lang": "neutral",
     "source": "ai"
   },
-  "3815906": {
-    "name": "Jet Apartments - IBIZA",
+  "852613168247716": {
+    "name": "Sa Pedrera - Atlantis",
     "lang": "neutral",
     "source": "ai"
   },
@@ -7329,13 +7329,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "292563882": {
-    "name": "Formantera, Ibiza",
+  "265266509": {
+    "name": "Café de Hoeck Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
-  "265266509": {
-    "name": "Café de Hoeck Ibiza",
+  "292563882": {
+    "name": "Formantera, Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -7359,15 +7359,20 @@
     "lang": "ca",
     "source": "dict"
   },
+  "729617457": {
+    "name": "Salinas Ibiza",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "469244433": {
     "name": "Ibiza Cala Tarida",
     "lang": "neutral",
     "source": "ai"
   },
-  "729617457": {
-    "name": "Salinas Ibiza",
-    "lang": "neutral",
-    "source": "ai"
+  "1935828596710345": {
+    "name": "Club de Campo Ibiza",
+    "lang": "es",
+    "source": "dict"
   },
   "405205066726709": {
     "name": "Enjoy Tattoo Ibiza",
@@ -7378,11 +7383,6 @@
     "name": "La Bodega Talamanca",
     "lang": "es",
     "source": "ai"
-  },
-  "1935828596710345": {
-    "name": "Club de Campo Ibiza",
-    "lang": "es",
-    "source": "dict"
   },
   "127738751432143": {
     "name": "Amorino Ibiza",
@@ -7409,13 +7409,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "2592492797435948": {
-    "name": "Ibiza Poke",
+  "827821791": {
+    "name": "Club ABC Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
-  "827821791": {
-    "name": "Club ABC Ibiza",
+  "2592492797435948": {
+    "name": "Ibiza Poke",
     "lang": "neutral",
     "source": "ai"
   },
@@ -7429,13 +7429,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "1129708630542937": {
-    "name": "Home Loos Ibiza",
+  "126027065740938": {
+    "name": "LA FĀMILIA IBIZA",
     "lang": "neutral",
     "source": "ai"
   },
-  "126027065740938": {
-    "name": "LA FĀMILIA IBIZA",
+  "1129708630542937": {
+    "name": "Home Loos Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -7574,6 +7574,11 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "360706034": {
+    "name": "Parc Reina Sofia - Eivissa",
+    "lang": "ca",
+    "source": "dict"
+  },
   "249980749": {
     "name": "Cafe Del Mar ( Ibiza ,San Antonio )",
     "lang": "en",
@@ -7582,11 +7587,6 @@
   "402424349892880": {
     "name": "Faro de Botafoc",
     "lang": "es",
-    "source": "dict"
-  },
-  "360706034": {
-    "name": "Parc Reina Sofia - Eivissa",
-    "lang": "ca",
     "source": "dict"
   },
   "4628675": {
@@ -7599,15 +7599,15 @@
     "lang": "en",
     "source": "dict"
   },
-  "172300860101407": {
-    "name": "White Buddha",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "387491624452081": {
     "name": "El Nautico Ibiza Restaurante",
     "lang": "es",
     "source": "dict"
+  },
+  "172300860101407": {
+    "name": "White Buddha",
+    "lang": "neutral",
+    "source": "ai"
   },
   "946014658": {
     "name": "Ibiza Aeroport",
@@ -7759,13 +7759,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "111532135297937": {
-    "name": "Exótico Ibiza",
+  "244285585665391": {
+    "name": "Club Náutico Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
-  "244285585665391": {
-    "name": "Club Náutico Ibiza",
+  "111532135297937": {
+    "name": "Exótico Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -7864,8 +7864,8 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "110362817418530": {
-    "name": "Moorea",
+  "443657156": {
+    "name": "San Joan De Labritja",
     "lang": "neutral",
     "source": "ai"
   },
@@ -7874,19 +7874,19 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "443657156": {
-    "name": "San Joan De Labritja",
+  "110362817418530": {
+    "name": "Moorea",
+    "lang": "neutral",
+    "source": "ai"
+  },
+  "102068649525664": {
+    "name": "Bonito tapas bar",
     "lang": "neutral",
     "source": "ai"
   },
   "346621114": {
     "name": "Le Pacha, Ibiza",
     "lang": "other",
-    "source": "ai"
-  },
-  "102068649525664": {
-    "name": "Bonito tapas bar",
-    "lang": "neutral",
     "source": "ai"
   },
   "740165406": {
@@ -7909,13 +7909,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "521502450": {
-    "name": "Sant Josep DeSa Talaia",
+  "359636563": {
+    "name": "Dos Dos Quality Burgers",
     "lang": "neutral",
     "source": "ai"
   },
-  "359636563": {
-    "name": "Dos Dos Quality Burgers",
+  "521502450": {
+    "name": "Sant Josep DeSa Talaia",
     "lang": "neutral",
     "source": "ai"
   },
@@ -7939,14 +7939,14 @@
     "lang": "en",
     "source": "dict"
   },
-  "721484114668125": {
-    "name": "Bella Napoli",
-    "lang": "other",
-    "source": "ai"
-  },
   "1030569581": {
     "name": "Talamanca",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "721484114668125": {
+    "name": "Bella Napoli",
+    "lang": "other",
     "source": "ai"
   },
   "231422425": {
@@ -7959,15 +7959,15 @@
     "lang": "other",
     "source": "ai"
   },
-  "11929227": {
-    "name": "Heladeria Los Valencianos",
-    "lang": "es",
-    "source": "dict"
-  },
   "277992632": {
     "name": "Cala Gracio Ibiza",
     "lang": "neutral",
     "source": "ai"
+  },
+  "11929227": {
+    "name": "Heladeria Los Valencianos",
+    "lang": "es",
+    "source": "dict"
   },
   "105122451321690": {
     "name": "UNIC Restaurante Ibiza",
@@ -8004,15 +8004,15 @@
     "lang": "en",
     "source": "dict"
   },
-  "130467177016921": {
-    "name": "Restaurante Soleado Ibiza",
-    "lang": "es",
-    "source": "dict"
-  },
   "177164709583619": {
     "name": "La Cabaña Ibiza",
     "lang": "neutral",
     "source": "ai"
+  },
+  "130467177016921": {
+    "name": "Restaurante Soleado Ibiza",
+    "lang": "es",
+    "source": "dict"
   },
   "255459750": {
     "name": "Bar 1805 Ibiza",
@@ -8029,15 +8029,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1556983907960373": {
-    "name": "Los Rosales Restaurante",
-    "lang": "es",
-    "source": "dict"
-  },
   "285017787": {
     "name": "New Ushuaia Tower",
     "lang": "neutral",
     "source": "ai"
+  },
+  "1556983907960373": {
+    "name": "Los Rosales Restaurante",
+    "lang": "es",
+    "source": "dict"
   },
   "2182633598490123": {
     "name": "The Pool @ Algarb Hotel",
@@ -8054,15 +8054,15 @@
     "lang": "es",
     "source": "dict"
   },
-  "745949725": {
-    "name": "Eivissa, Islas Baleares",
-    "lang": "es",
-    "source": "dict"
-  },
   "275016251": {
     "name": "Sirenis Vital Spa",
     "lang": "neutral",
     "source": "ai"
+  },
+  "745949725": {
+    "name": "Eivissa, Islas Baleares",
+    "lang": "es",
+    "source": "dict"
   },
   "449315849": {
     "name": "Fabric Tattoo Ibiza",
@@ -8104,18 +8104,13 @@
     "lang": "es",
     "source": "dict"
   },
-  "376980643": {
-    "name": "La Brasa-ibiza",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "266603795": {
     "name": "Dalt Villa El Castillo De Eivissa",
     "lang": "es",
     "source": "dict"
   },
-  "112825061": {
-    "name": "Es Jardi",
+  "376980643": {
+    "name": "La Brasa-ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -8123,6 +8118,11 @@
     "name": "Playa de s'Estanyol",
     "lang": "es",
     "source": "dict"
+  },
+  "112825061": {
+    "name": "Es Jardi",
+    "lang": "neutral",
+    "source": "ai"
   },
   "498914347190308": {
     "name": "Ibiza Town Castle",
@@ -8134,14 +8134,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1102944016416597": {
-    "name": "Pulsazione Ibiza",
-    "lang": "other",
-    "source": "ai"
-  },
   "950009351856173": {
     "name": "Eurostars Ibiza",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "1102944016416597": {
+    "name": "Pulsazione Ibiza",
+    "lang": "other",
     "source": "ai"
   },
   "1005434538": {
@@ -8169,14 +8169,14 @@
     "lang": "en",
     "source": "dict"
   },
-  "924408447676444": {
-    "name": "El Bucanero",
-    "lang": "es",
-    "source": "ai"
-  },
   "186177628059150": {
     "name": "Mi Casa",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "924408447676444": {
+    "name": "El Bucanero",
+    "lang": "es",
     "source": "ai"
   },
   "351705071": {
@@ -8219,15 +8219,15 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "206941783349254": {
-    "name": "Calle De La Virgen 5 - Puerto De ibiza",
-    "lang": "es",
-    "source": "dict"
-  },
   "767463754": {
     "name": "Benniras",
     "lang": "neutral",
     "source": "ai"
+  },
+  "206941783349254": {
+    "name": "Calle De La Virgen 5 - Puerto De ibiza",
+    "lang": "es",
+    "source": "dict"
   },
   "227157978": {
     "name": "Paseo Maritimo Ibiza",
@@ -8259,23 +8259,23 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1815371645395755": {
-    "name": "HEART IBIZA CLUB",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "533838268": {
     "name": "RESET",
     "lang": "neutral",
     "source": "ai"
   },
-  "360005754141555": {
-    "name": "Ibiza Universe",
+  "1815371645395755": {
+    "name": "HEART IBIZA CLUB",
     "lang": "neutral",
     "source": "ai"
   },
   "104154055409906": {
     "name": "Ocean Drive Ibiza",
+    "lang": "neutral",
+    "source": "ai"
+  },
+  "360005754141555": {
+    "name": "Ibiza Universe",
     "lang": "neutral",
     "source": "ai"
   },
@@ -8349,15 +8349,15 @@
     "lang": "es",
     "source": "dict"
   },
-  "1908560082713710": {
-    "name": "Tiburon Formentera",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "7927606": {
     "name": "Faro Botafoch",
     "lang": "es",
     "source": "dict"
+  },
+  "1908560082713710": {
+    "name": "Tiburon Formentera",
+    "lang": "neutral",
+    "source": "ai"
   },
   "264782242": {
     "name": "Sant'antonio Ibiza",
@@ -8394,13 +8394,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "1024142957726986": {
-    "name": "Pyramid Ibiza",
+  "503036226766985": {
+    "name": "Estación Marítima Ibiza-Botafoch",
     "lang": "neutral",
     "source": "ai"
   },
-  "503036226766985": {
-    "name": "Estación Marítima Ibiza-Botafoch",
+  "1024142957726986": {
+    "name": "Pyramid Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -8409,23 +8409,23 @@
     "lang": "es",
     "source": "dict"
   },
-  "1409649999102964": {
-    "name": "Dalt Vila",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "1918170835061986": {
     "name": "Vila Café",
     "lang": "neutral",
     "source": "ai"
   },
-  "1031110039": {
-    "name": "Wesselton Ibiza",
+  "103756790969079": {
+    "name": "Peix Cru",
     "lang": "neutral",
     "source": "ai"
   },
-  "103756790969079": {
-    "name": "Peix Cru",
+  "1409649999102964": {
+    "name": "Dalt Vila",
+    "lang": "neutral",
+    "source": "ai"
+  },
+  "1031110039": {
+    "name": "Wesselton Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -8444,13 +8444,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "94694704": {
-    "name": "La Kokotxa 3.0",
+  "968379803260810": {
+    "name": "Jeffrey's Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
-  "968379803260810": {
-    "name": "Jeffrey's Ibiza",
+  "94694704": {
+    "name": "La Kokotxa 3.0",
     "lang": "neutral",
     "source": "ai"
   },
@@ -8459,14 +8459,14 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "259163054": {
-    "name": "Hard Rock Cafe Ibiza",
-    "lang": "en",
-    "source": "ai"
-  },
   "175846259627094": {
     "name": "Cala Saladeta, Eivissa",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "259163054": {
+    "name": "Hard Rock Cafe Ibiza",
+    "lang": "en",
     "source": "ai"
   },
   "118532794688082": {
@@ -8509,13 +8509,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "644620449010298": {
-    "name": "Greyibiza",
+  "1543796915928325": {
+    "name": "Pau Brasil Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
-  "1543796915928325": {
-    "name": "Pau Brasil Ibiza",
+  "644620449010298": {
+    "name": "Greyibiza",
     "lang": "neutral",
     "source": "ai"
   },
@@ -8534,6 +8534,11 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "434215213702358": {
+    "name": "Orígens David Pomar",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "306414989": {
     "name": "Aguamar, Ibiza",
     "lang": "neutral",
@@ -8543,11 +8548,6 @@
     "name": "Eivissa Town",
     "lang": "en",
     "source": "dict"
-  },
-  "434215213702358": {
-    "name": "Orígens David Pomar",
-    "lang": "neutral",
-    "source": "ai"
   },
   "258899652": {
     "name": "LAS BOAS Resort IBIZA",
@@ -8614,13 +8614,13 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "103179499549008": {
-    "name": "Contrabando Cocktail Pub",
+  "861977343": {
+    "name": "The White Angel Ibiza - NL",
     "lang": "en",
     "source": "dict"
   },
-  "861977343": {
-    "name": "The White Angel Ibiza - NL",
+  "103179499549008": {
+    "name": "Contrabando Cocktail Pub",
     "lang": "en",
     "source": "dict"
   },
@@ -8649,9 +8649,19 @@
     "lang": "neutral",
     "source": "ai"
   },
+  "782166042": {
+    "name": "De Miedo Rock Bar Ibiza",
+    "lang": "neutral",
+    "source": "ai"
+  },
   "282801298525388": {
     "name": "En El Mar",
     "lang": "neutral",
+    "source": "ai"
+  },
+  "248392782": {
+    "name": "Capuccino Grand Cafe",
+    "lang": "en",
     "source": "ai"
   },
   "274311332": {
@@ -8664,28 +8674,18 @@
     "lang": "neutral",
     "source": "ai"
   },
-  "248392782": {
-    "name": "Capuccino Grand Cafe",
-    "lang": "en",
-    "source": "ai"
-  },
-  "782166042": {
-    "name": "De Miedo Rock Bar Ibiza",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "789279244": {
     "name": "Ivissa",
     "lang": "neutral",
     "source": "ai"
   },
-  "277855824": {
-    "name": "Cap De Barbaria - Formentera",
+  "2254694167926274": {
+    "name": "Villa Can Nemo, Ibiza",
     "lang": "neutral",
     "source": "ai"
   },
-  "2254694167926274": {
-    "name": "Villa Can Nemo, Ibiza",
+  "277855824": {
+    "name": "Cap De Barbaria - Formentera",
     "lang": "neutral",
     "source": "ai"
   },
@@ -8739,24 +8739,24 @@
     "lang": "es",
     "source": "dict"
   },
-  "1632826950356395": {
-    "name": "Anymaladas",
-    "lang": "neutral",
-    "source": "ai"
-  },
   "24834255": {
     "name": "Manoa",
     "lang": "neutral",
     "source": "ai"
   },
-  "346217596316436": {
-    "name": "Oli Beach",
-    "lang": "en",
-    "source": "dict"
+  "1632826950356395": {
+    "name": "Anymaladas",
+    "lang": "neutral",
+    "source": "ai"
   },
   "481607588910282": {
     "name": "Bar Restaurante Asador Arami",
     "lang": "es",
+    "source": "dict"
+  },
+  "346217596316436": {
+    "name": "Oli Beach",
+    "lang": "en",
     "source": "dict"
   }
 }
